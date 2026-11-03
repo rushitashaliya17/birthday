@@ -15,9 +15,9 @@ export const ScrapbookNav: React.FC<ScrapbookNavProps> = ({
   const [isMuted, setIsMuted] = useState(soundFx.isMuted);
 
   const toggleMute = () => {
-    soundFx.isMuted = !soundFx.isMuted;
-    setIsMuted(soundFx.isMuted);
-    if (!soundFx.isMuted) {
+    const muted = soundFx.toggleMute();
+    setIsMuted(muted);
+    if (!muted) {
       soundFx.playCameraClick();
     }
   };

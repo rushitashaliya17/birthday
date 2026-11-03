@@ -14,6 +14,7 @@ export const PixelEnvelope: React.FC<PixelEnvelopeProps> = ({ onOpen }) => {
     if (openingState !== 'idle') return;
 
     soundFx.playOpenLetter();
+    soundFx.startBgMusic();
     setOpeningState('shaking');
 
     // Spawn tiny pixel hearts

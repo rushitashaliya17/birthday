@@ -11,6 +11,7 @@ import { PhotoboothGallery } from './components/PhotoboothGallery.tsx';
 import { LettersSection } from './components/LettersSection.tsx';
 import { FinalGoodbye } from './components/FinalGoodbye.tsx';
 import { ScrapbookNav } from './components/ScrapbookNav.tsx';
+import { VintageMusicPlayer } from './components/VintageMusicPlayer.tsx';
 
 export default function App() {
   const [stage, setStage] = useState<'envelope' | 'main'>('envelope');
@@ -40,6 +41,9 @@ export default function App() {
         onNavigate={scrollToSection}
         onReturnToEnvelope={handleRestart}
       />
+
+      {/* Floating Vintage Music Player: Bertha Tillman - Oh My Angel */}
+      <VintageMusicPlayer />
 
       {stage === 'envelope' ? (
         /* PAGE ONE: THE PIXEL ENVELOPE (Full-Screen Experience) */
