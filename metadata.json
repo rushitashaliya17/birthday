@@ -1,0 +1,6 @@
+{
+  "name": "My Jigar Da Tukda - Birthday Scrapbook",
+  "description": "An interactive handmade birthday scrapbook combining vintage stationery, retro pixel art, friendship memories, and letters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
